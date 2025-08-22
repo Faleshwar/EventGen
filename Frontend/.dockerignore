@@ -1,0 +1,44 @@
+# Dependency directories
+node_modules
+bower_components
+
+# Build output
+build
+dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE settings
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Docker
+.dockerignore
+Dockerfile
+
+# Env files (sensitive info)
+.env
+.env.development
+.env.test.local
+
+
+
+app.js
+README.md

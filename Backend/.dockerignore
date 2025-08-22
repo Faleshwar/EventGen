@@ -1,0 +1,36 @@
+target
+
+!.mvn/wrapper/maven-wrapper.jar
+
+.mvn/wrapper/maven-wrapper.jar
+
+# Local properties file
+.local.properties
+
+# IDE related files
+.idea
+*.iml
+*.ipr
+*.iws
+.vscode
+
+# logs
+*.logs
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Docker
+.dockerignore
+Dockerfile
+
+# Temporary file
+*.tmp
+*.swp
+
+
